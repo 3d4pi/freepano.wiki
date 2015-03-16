@@ -42,4 +42,4 @@ Using a motion-enabled device (like a smartphone), go to the following address:
 
     http://<web-server-ip>:3000/
 
-Follow the calibration process on the desktop screen. This has been tested on Firefox Mobile.
+Follow the calibration process on the desktop screen. This has been tested on Firefox Mobile 36.0 on Android 4.2.2.
