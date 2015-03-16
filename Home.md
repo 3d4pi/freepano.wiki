@@ -31,7 +31,7 @@ Using your browser, go to the following address:
 
     http://<web-server-ip>/freepano/example/
 
-## Remote control
+## Remote control (example implementation)
 
 To use the remote control feature, start the websocket server using _node.js_:
 
