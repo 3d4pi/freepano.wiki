@@ -7,8 +7,8 @@ _freepano_ is a WebGL panorama viewer based on [three.js](http://threejs.org).
 _freepano_ has been tested on Ubuntu 14.04 LTS and comes with the following package dependencies:
 
 * __apache2__ (or _any_ webserver)
-* __node.js__ (__optional__, tested on 0.10.37)
-* __npm__ (__optional__, tested on 1.4.28)
+* __node.js__ (__optional__, tested on 0.10.25)
+* __npm__ (__optional__, tested on 1.3.10)
 
 ## Installation
 
@@ -36,7 +36,7 @@ Using your browser, go to the following address:
 To use the remote control feature, start the websocket server using _node.js_:
 
     $ cd /var/www/html/freepano/js/nodejs/remotecontrols/
-    $ node index.js
+    $ nodejs index.js
 
 Using a motion-enabled device (like a smartphone), go to the following address:
 
