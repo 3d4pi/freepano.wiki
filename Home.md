@@ -18,7 +18,7 @@ Go to Apache's document root (or your webserver's document root):
 
 Clone the repository using the command:
 
-    $ git clone https://github.com/FoxelSA/freepano.git
+    $ git clone --recursive https://github.com/3d4pi/freepano.git
 
 To use the remote control feature, please install the its dependencies using _npm_:
 
